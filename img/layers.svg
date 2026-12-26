@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 380" fill="none">
+<defs>
+ <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#c6c4bb"/></pattern>
+ <linearGradient id="top" x2="1" y2="1"><stop stop-color="#ffac73"/><stop offset="1" stop-color="#ff552a"/></linearGradient>
+ <g id="layer" stroke="#18283a" stroke-width="2" stroke-linejoin="round">
+ <path d="M66 89v16l154 82 154-82V89L220 7Z" fill="#192b3b"/>
+ <path d="M66 89l154 82 154-82L220 7Z"/>
+ <path d="M220 171v15m96-58 36-19" stroke="#fff"/>
+ </g>
+</defs>
+<rect width="440" height="380" fill="url(#grid)"/>
+<path d="M30 190l190 102 190-102M220 0v380M66 75v207m308 0V75" stroke="#7f8993" stroke-dasharray="4 5"/>
+<use href="#layer" y="169" fill="#ced7dc"/>
+<use href="#layer" y="96" fill="url(#top)"/>
+<use href="#layer" y="23" fill="#fffdf8"/>
+<g transform="matrix(1 .53 -1 .53 220 112)" stroke="#192b3b" stroke-width="6" stroke-linejoin="round">
+<path d="M-39-21l-22 21 22 21M39-21L61 0 39 21M9-34L-9 34"/>
+</g>
+<path d="M66 112H24v91m350-18h40v-82M220 356v-28" stroke="#192b3b" stroke-width="2"/>
+<g fill="#ff642e" stroke="#192b3b" stroke-width="2"><circle cx="24" cy="203" r="6"/><circle cx="414" cy="103" r="6"/><circle cx="220" cy="328" r="6"/></g>
+</svg>
